@@ -1,6 +1,6 @@
-<table align="center" width="100%">
-  <tr>
-    <td valign="top" width="50%" style="padding-left: 10px; padding-right: 0;">
+<table align="center" width="100%" style="border-collapse: collapse; border: none;">
+  <tr style="border: none;">
+    <td valign="top" width="55%" style="padding: 10px; border: none;">
       
       <h4>Programming Languages 📚</h4>
       <div style="display: flex; flex-wrap: wrap; gap: 10px;">
@@ -69,20 +69,19 @@
       </div>
 
     </td>
-    <td valign="top" width="50%" style="padding-left: 20px; padding-right: 0;">
-      <div align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anoreh02&theme=github_dark&layout=donut&hide_border=true&langs_count=8" alt="Most Used Languages" style="border-radius: 10px; width: 90%; max-width: 300px;" />
-      </div>
+    <td valign="center" align="center" width="45%" style="padding: 10px; border: none;">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anoreh02&theme=github_dark&layout=donut&hide_border=true&langs_count=8" alt="Most Used Languages" style="border-radius: 10px; width: 100%; max-width: 350px;" />
     </td>
   </tr>
 </table>
 
----
+<br>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anoreh02&show_icons=true&locale=en&theme=dark&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
-  <br>
+  <img src="https://github-readme-stats.vercel.app/api?username=anoreh02&show_icons=true&locale=en&theme=github_dark&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
 </p>
+
+<br>
 
 <p align="center">
   <a href="https://fb.com/cyreh.bayson.96" target="_blank">
@@ -95,5 +94,3 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
-
----
